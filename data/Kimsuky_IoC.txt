@@ -393,3 +393,5 @@ filename,sha256,tags,Report_link
 "INS_20260910_No84729103.lnk","7978e6f49f87148fe9627b7978675989df978f86ae352d07dd8e4bef6d00cf5a","Kimsuky,lnk","https://bazaar.abuse.ch/sample/7978e6f49f87148fe9627b7978675989df978f86ae352d07dd8e4bef6d00cf5a/"
 "건강검진.lnk","399cc61557f427e3e2712b5a2207dd4aadba90914f56563edc6dec61248cb15b","DPRK,Kimsuky,lnk","https://bazaar.abuse.ch/sample/399cc61557f427e3e2712b5a2207dd4aadba90914f56563edc6dec61248cb15b/"
 "자금출처 소명서CaryPact 동적 수익 참고표 V1-V10..zip","0ace26141b9fad0a395a43c0b208e5e943d6de25bdd0bbd1d37bf991b4fa1053","apt,DPRK,Kimsuky,zip","https://bazaar.abuse.ch/sample/0ace26141b9fad0a395a43c0b208e5e943d6de25bdd0bbd1d37bf991b4fa1053/"
+"국세환급금지급통지서.zip","efe785d1b6f4593915108b6d3b1b4d836f63f61e7ce0e0babbb5ba974a9775ce","DPRK,Kimsuky,zip","https://bazaar.abuse.ch/sample/efe785d1b6f4593915108b6d3b1b4d836f63f61e7ce0e0babbb5ba974a9775ce/"
+"국세환급금지급통지서.lnk","fb0be85cb7a4779b8cadbf8f826848895cf0475e8af5d1481695350eb9b52397","APT43,DPRK,Kimsuky,lnk","https://bazaar.abuse.ch/sample/fb0be85cb7a4779b8cadbf8f826848895cf0475e8af5d1481695350eb9b52397/"
